@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Master</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <p class="chip">Frontend Challenge</p>
+      <h1>Quiz Master</h1>
+      <div class="meta">
+        <p>Question <span id="currentQuestion">1</span>/<span id="totalQuestions">0</span></p>
+        <p>Time Left: <span id="timer">15</span>s</p>
+      </div>
+    </header>
+
+    <main>
+      <article class="question-box">
+        <h2 id="questionText">Question text</h2>
+        <div id="answers" class="answers"></div>
+      </article>
+
+      <div class="actions">
+        <button id="nextBtn" disabled>Next</button>
+      </div>
+
+      <section id="result" class="result hidden">
+        <h3>Quiz Complete!</h3>
+        <p id="scoreText"></p>
+        <button id="restartBtn">Play Again</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
